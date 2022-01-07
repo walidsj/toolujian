@@ -1,9 +1,18 @@
-<p align="center"><a href="https://walidsj.github.io/toolujian/" target="_blank"><img src="https://walidsj.github.io/toolujian/img/apel.png" width="92"></a></p>
+<p align="center">
+  <a href="https://walidsj.github.io/toolujian/" target="_blank">
+    <img src="https://walidsj.github.io/toolujian/img/apel.png" width="92">
+    <h1 align="center">Tool Ujian Ganjil</h1>
+  </a>
+</p>
 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/50021257/98807107-bfdd5500-244c-11eb-9c28-a51c1064d57c.png" alt="Build Status">
-<img src="https://user-images.githubusercontent.com/50021257/98807147-cf5c9e00-244c-11eb-967c-8a6fa7f5a995.png" alt="License">
+  <a href="https://github.com/walidsj/toolujian/issues"><img alt="GitHub issues" src="https://img.shields.io/github/issues/walidsj/toolujian?style=flat-square"></a>
+  <a href="https://github.com/walidsj/toolujian/network"><img alt="GitHub forks" src="https://img.shields.io/github/forks/walidsj/toolujian?style=flat-square"></a>
+  <a href="https://github.com/walidsj/toolujian/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/walidsj/toolujian?style=flat-square"></a>
+  <a href="https://github.com/walidsj/toolujian/blob/main/LICENSE"><img alt="GitHub license" src="https://img.shields.io/github/license/walidsj/toolujian?style=flat-square"></a>
 </p>
+![98477190-e6bb4180-2228-11eb-83ca-b9510e919b30](https://user-images.githubusercontent.com/50021257/148532692-baf17f19-256a-4fde-aeb1-28ceefe84694.jpg)![99181832-bb25e300-2763-11eb-8aaa-49b3e0c75698](https://user-images.githubusercontent.com/50021257/148532693-8ee2c0f5-65c9-4bda-b435-e3922aa97842.png)
+
 
 ## About
 This tool has usability for formatting and naming the exam answer sheets or files in accordance with applicable provisions that have been established by the educational institution of [PKN STAN](https://www.linkedin.com/school/politeknik-keuangan-negara-stan/) (State Finance Polytechnic of STAN). By using optimal html and javascript programing language, we finally can produce a simple program like this tool but very useful for student's exam lifes, especially in [campus of PKN STAN](https://pknstan.ac.id).
