@@ -21,6 +21,8 @@ It uses Cookies as a central userdata storage (instead of using LocalStorage bec
 * [About](#about)
 * [Features](#features)
 * [Screenshots](#screenshots)
+* [Latest Tool](#latest-tool)
+* [License](#license)
 
 In the latest release, this tool includes update with an extensible and more modern javascript framework named Vue.js, replaces the former javascript library JQuery that implemented well before to this tool in the earlier version. That replacement of course didn't cause the application lose its functions because it was properly ported. It also includes a new notification feature using Toastify plugin (3rd party Vue.js plugin).
 
@@ -37,3 +39,12 @@ This tool currently supports Progressive Web App (PWA) so it can be installed vi
 ## Screenshots
 ![image](https://user-images.githubusercontent.com/50021257/98477190-e6bb4180-2228-11eb-83ca-b9510e919b30.jpg)
 ![image](https://user-images.githubusercontent.com/50021257/99181832-bb25e300-2763-11eb-8aaa-49b3e0c75698.png)
+
+## Latest Tool
+
+* [Tooluji by Walid (Next.js)](https://uji.vercel.app) - [Github](https://github.com/walidsj/toolujian-next)
+* [Tooluji Baru (Create React App)](https://github.com/walidsj/tooluji-baru)
+
+## License
+
+Tool Ujian Ganjil is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
